@@ -1,0 +1,33 @@
+body {
+    font-family: sans-serif;
+    text-align: center;
+}
+
+#image {
+    width: 400px;
+    height: 300px;
+    line-height: 300px; /* Centrage vertical du texte */
+    text-align: center;
+    margin: 20px auto;
+    border: 5px solid #000;
+    background-color: #8e68ff; /* Couleur d'arrière-plan initiale */
+    color: white;
+    font-size: 1.5em;
+    font-weight: bold;
+
+    /* Styles pour afficher l'image d'arrière-plan */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    /* Le texte doit disparaître lorsque l'image apparaît, donc on le centre à l'intérieur */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.preview {
+    margin: 10px;
+    border: 2px solid #333;
+    cursor: pointer;
+}
